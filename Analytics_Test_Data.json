@@ -1,0 +1,85 @@
+[
+  {
+    "invoice_number": "INV-2024-001",
+    "vendor": {
+      "name": "Acme Corp",
+      "email": "contact@acme.com",
+      "phone": "+1-555-0100",
+      "address": "123 Business St, New York, NY 10001"
+    },
+    "customer": {
+      "name": "TechStart Inc",
+      "email": "billing@techstart.com",
+      "phone": "+1-555-0200",
+      "address": "456 Innovation Ave, San Francisco, CA 94102"
+    },
+    "issue_date": "2024-01-15",
+    "due_date": "2024-02-15",
+    "subtotal": 10000.00,
+    "tax_amount": 800.00,
+    "total_amount": 10800.00,
+    "status": "pending",
+    "document_url": "https://example.com/invoices/inv-2024-001.pdf",
+    "notes": "Net 30 payment terms",
+    "line_items": [
+      {
+        "description": "Software Development Services",
+        "category": "Professional Services",
+        "quantity": 100,
+        "unit_price": 80.00,
+        "amount": 8000.00
+      },
+      {
+        "description": "Cloud Infrastructure",
+        "category": "Infrastructure",
+        "quantity": 1,
+        "unit_price": 2000.00,
+        "amount": 2000.00
+      }
+    ],
+    "payments": [
+      {
+        "amount": 5000.00,
+        "payment_date": "2024-02-01",
+        "payment_method": "Bank Transfer",
+        "reference": "TXN-123456",
+        "notes": "Partial payment"
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-2024-002",
+    "vendor": {
+      "name": "Global Solutions Ltd",
+      "email": "invoices@globalsolutions.com",
+      "phone": "+1-555-0300"
+    },
+    "customer": {
+      "name": "Enterprise Co",
+      "email": "ap@enterprise.com"
+    },
+    "issue_date": "2024-01-20",
+    "due_date": "2024-02-20",
+    "subtotal": 25000.00,
+    "tax_amount": 2000.00,
+    "total_amount": 27000.00,
+    "status": "paid",
+    "line_items": [
+      {
+        "description": "Annual License Fee",
+        "category": "Software Licenses",
+        "quantity": 50,
+        "unit_price": 500.00,
+        "amount": 25000.00
+      }
+    ],
+    "payments": [
+      {
+        "amount": 27000.00,
+        "payment_date": "2024-02-10",
+        "payment_method": "Credit Card",
+        "reference": "CC-789012"
+      }
+    ]
+  }
+]
